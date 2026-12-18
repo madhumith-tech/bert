@@ -1,0 +1,117 @@
+{
+  "splits": {
+    "train": {
+      "num_sentences": 155,
+      "num_tokens": 1630,
+      "avg_sentence_length": 10.52,
+      "min_sentence_length": 7,
+      "max_sentence_length": 15,
+      "num_entities": 399,
+      "avg_entities_per_sentence": 2.57,
+      "multiword_entity_ratio": 0.4336,
+      "entity_counts": {
+        "PER": 65,
+        "ORG": 119,
+        "LOC": 159,
+        "MISC": 56
+      },
+      "tag_counts": {
+        "O": 1025,
+        "B-PER": 65,
+        "I-PER": 68,
+        "B-ORG": 119,
+        "I-ORG": 85,
+        "B-LOC": 159,
+        "I-LOC": 28,
+        "B-MISC": 56,
+        "I-MISC": 25
+      },
+      "domain_counts": {
+        "tech": 35,
+        "finance": 30,
+        "news": 30,
+        "science": 30,
+        "sports": 30
+      }
+    },
+    "val": {
+      "num_sentences": 36,
+      "num_tokens": 347,
+      "avg_sentence_length": 9.64,
+      "min_sentence_length": 7,
+      "max_sentence_length": 13,
+      "num_entities": 94,
+      "avg_entities_per_sentence": 2.61,
+      "multiword_entity_ratio": 0.3511,
+      "entity_counts": {
+        "PER": 9,
+        "ORG": 36,
+        "LOC": 40,
+        "MISC": 9
+      },
+      "tag_counts": {
+        "O": 213,
+        "B-PER": 9,
+        "I-PER": 9,
+        "B-ORG": 36,
+        "I-ORG": 21,
+        "B-LOC": 40,
+        "I-LOC": 4,
+        "B-MISC": 9,
+        "I-MISC": 6
+      },
+      "domain_counts": {
+        "tech": 9,
+        "finance": 6,
+        "news": 7,
+        "science": 7,
+        "sports": 7
+      }
+    },
+    "test": {
+      "num_sentences": 50,
+      "num_tokens": 490,
+      "avg_sentence_length": 9.8,
+      "min_sentence_length": 7,
+      "max_sentence_length": 15,
+      "num_entities": 133,
+      "avg_entities_per_sentence": 2.66,
+      "multiword_entity_ratio": 0.4211,
+      "entity_counts": {
+        "PER": 17,
+        "ORG": 43,
+        "LOC": 59,
+        "MISC": 14
+      },
+      "tag_counts": {
+        "O": 293,
+        "B-PER": 17,
+        "I-PER": 17,
+        "B-ORG": 43,
+        "I-ORG": 34,
+        "B-LOC": 59,
+        "I-LOC": 9,
+        "B-MISC": 14,
+        "I-MISC": 4
+      },
+      "domain_counts": {
+        "tech": 10,
+        "finance": 10,
+        "news": 10,
+        "science": 10,
+        "sports": 10
+      }
+    }
+  },
+  "overall": {
+    "num_sentences": 241,
+    "num_tokens": 2467,
+    "num_entities": 626,
+    "entity_counts": {
+      "PER": 91,
+      "ORG": 198,
+      "LOC": 258,
+      "MISC": 79
+    }
+  }
+}

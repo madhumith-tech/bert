@@ -1,0 +1,984 @@
+[
+  {
+    "id": "val_001",
+    "domain": "tech",
+    "tokens": [
+      "Sundar",
+      "Pichai",
+      "met",
+      "developers",
+      "at",
+      "Google",
+      "in",
+      "Zurich",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_002",
+    "domain": "tech",
+    "tokens": [
+      "Hugging",
+      "Face",
+      "released",
+      "BERT",
+      "evaluation",
+      "benchmarks",
+      "in",
+      "Paris",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_003",
+    "domain": "tech",
+    "tokens": [
+      "Nvidia",
+      "and",
+      "Microsoft",
+      "optimized",
+      "PyTorch",
+      "workloads",
+      "in",
+      "Seattle",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "B-ORG",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_004",
+    "domain": "tech",
+    "tokens": [
+      "Elena",
+      "Rostova",
+      "joined",
+      "DeepMind",
+      "after",
+      "graduating",
+      "from",
+      "Stanford",
+      "University",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O"
+    ]
+  },
+  {
+    "id": "val_005",
+    "domain": "tech",
+    "tokens": [
+      "Oracle",
+      "signed",
+      "cloud",
+      "contracts",
+      "with",
+      "hospitals",
+      "in",
+      "Boston",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_006",
+    "domain": "tech",
+    "tokens": [
+      "Databricks",
+      "opened",
+      "an",
+      "engineering",
+      "hub",
+      "in",
+      "Amsterdam",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_007",
+    "domain": "tech",
+    "tokens": [
+      "Fresh",
+      "green",
+      "apples",
+      "were",
+      "sold",
+      "outside",
+      "Apple",
+      "Park",
+      "in",
+      "Cupertino",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_008",
+    "domain": "tech",
+    "tokens": [
+      "Samsung",
+      "expanded",
+      "chip",
+      "packaging",
+      "plants",
+      "near",
+      "Seoul",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_009",
+    "domain": "finance",
+    "tokens": [
+      "Bank",
+      "of",
+      "England",
+      "officials",
+      "spoke",
+      "in",
+      "London",
+      "about",
+      "FTSE",
+      "100",
+      "liquidity",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "val_010",
+    "domain": "finance",
+    "tokens": [
+      "Goldman",
+      "Sachs",
+      "analysts",
+      "in",
+      "New",
+      "York",
+      "reviewed",
+      "S",
+      "P",
+      "500",
+      "margins",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "I-MISC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "val_011",
+    "domain": "finance",
+    "tokens": [
+      "Stripe",
+      "enabled",
+      "instant",
+      "payouts",
+      "for",
+      "startups",
+      "in",
+      "Dublin",
+      "and",
+      "Singapore",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_012",
+    "domain": "finance",
+    "tokens": [
+      "Christine",
+      "Lagarde",
+      "attended",
+      "IMF",
+      "panels",
+      "in",
+      "Washington",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_013",
+    "domain": "finance",
+    "tokens": [
+      "PayPal",
+      "partnered",
+      "with",
+      "banks",
+      "across",
+      "Germany",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_014",
+    "domain": "finance",
+    "tokens": [
+      "BlackRock",
+      "opened",
+      "a",
+      "research",
+      "desk",
+      "in",
+      "Tokyo",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_015",
+    "domain": "news",
+    "tokens": [
+      "Reuters",
+      "reported",
+      "from",
+      "Geneva",
+      "on",
+      "World",
+      "Health",
+      "Organization",
+      "funding",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "val_016",
+    "domain": "news",
+    "tokens": [
+      "BBC",
+      "aired",
+      "interviews",
+      "recorded",
+      "in",
+      "Edinburgh",
+      "and",
+      "Belfast",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_017",
+    "domain": "news",
+    "tokens": [
+      "United",
+      "Nations",
+      "envoys",
+      "met",
+      "in",
+      "Nairobi",
+      "to",
+      "draft",
+      "climate",
+      "targets",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "val_018",
+    "domain": "news",
+    "tokens": [
+      "The",
+      "European",
+      "Union",
+      "fined",
+      "social",
+      "platforms",
+      "in",
+      "Brussels",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_019",
+    "domain": "news",
+    "tokens": [
+      "The",
+      "New",
+      "York",
+      "Times",
+      "profiled",
+      "transit",
+      "planners",
+      "in",
+      "Montreal",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_020",
+    "domain": "news",
+    "tokens": [
+      "Heavy",
+      "rains",
+      "flooded",
+      "highways",
+      "between",
+      "Bangkok",
+      "and",
+      "Chiang",
+      "Mai",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_021",
+    "domain": "science",
+    "tokens": [
+      "NASA",
+      "and",
+      "JAXA",
+      "collaborated",
+      "on",
+      "orbital",
+      "experiments",
+      "above",
+      "Japan",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_022",
+    "domain": "science",
+    "tokens": [
+      "CERN",
+      "engineers",
+      "calibrated",
+      "magnets",
+      "in",
+      "Switzerland",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_023",
+    "domain": "science",
+    "tokens": [
+      "Jennifer",
+      "Doudna",
+      "presented",
+      "CRISPR",
+      "trials",
+      "in",
+      "San",
+      "Francisco",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_024",
+    "domain": "science",
+    "tokens": [
+      "MIT",
+      "biologists",
+      "published",
+      "cell",
+      "atlases",
+      "from",
+      "Cambridge",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_025",
+    "domain": "science",
+    "tokens": [
+      "SpaceX",
+      "recovered",
+      "a",
+      "Falcon",
+      "9",
+      "booster",
+      "off",
+      "Florida",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_026",
+    "domain": "science",
+    "tokens": [
+      "Astronomers",
+      "in",
+      "Chile",
+      "observed",
+      "distant",
+      "galaxies",
+      "using",
+      "ALMA",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-MISC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_027",
+    "domain": "sports",
+    "tokens": [
+      "Lionel",
+      "Messi",
+      "trained",
+      "with",
+      "Inter",
+      "Miami",
+      "before",
+      "the",
+      "match",
+      "in",
+      "Atlanta",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_028",
+    "domain": "sports",
+    "tokens": [
+      "Real",
+      "Madrid",
+      "traveled",
+      "to",
+      "London",
+      "for",
+      "the",
+      "Champions",
+      "League",
+      "final",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "val_029",
+    "domain": "sports",
+    "tokens": [
+      "Iga",
+      "Świątek",
+      "won",
+      "hard-court",
+      "matches",
+      "in",
+      "Indian",
+      "Wells",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_030",
+    "domain": "sports",
+    "tokens": [
+      "Ferrari",
+      "and",
+      "Red",
+      "Bull",
+      "Racing",
+      "tested",
+      "tires",
+      "at",
+      "Barcelona",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_031",
+    "domain": "sports",
+    "tokens": [
+      "Virat",
+      "Kohli",
+      "scored",
+      "a",
+      "century",
+      "in",
+      "Mumbai",
+      "during",
+      "the",
+      "World",
+      "Cup",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_032",
+    "domain": "sports",
+    "tokens": [
+      "Boston",
+      "Celtics",
+      "defeated",
+      "Miami",
+      "Heat",
+      "in",
+      "Massachusetts",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_033",
+    "domain": "news",
+    "tokens": [
+      "Tourists",
+      "traveled",
+      "to",
+      "Jordan",
+      "to",
+      "visit",
+      "historic",
+      "monuments",
+      "in",
+      "Petra",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_034",
+    "domain": "tech",
+    "tokens": [
+      "Tesla",
+      "opened",
+      "battery",
+      "factories",
+      "near",
+      "Austin",
+      "and",
+      "Berlin",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_035",
+    "domain": "science",
+    "tokens": [
+      "Marco",
+      "Rossi",
+      "directed",
+      "renewable",
+      "energy",
+      "research",
+      "at",
+      "Politecnico",
+      "di",
+      "Milano",
+      "in",
+      "Italy",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "val_036",
+    "domain": "sports",
+    "tokens": [
+      "Kylian",
+      "Mbappé",
+      "signed",
+      "with",
+      "Real",
+      "Madrid",
+      "after",
+      "leaving",
+      "Paris",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  }
+]

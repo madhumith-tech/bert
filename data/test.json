@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "test_001",
+    "domain": "tech",
+    "tokens": [
+      "Arvind",
+      "Krishna",
+      "announced",
+      "IBM",
+      "hybrid",
+      "cloud",
+      "investments",
+      "in",
+      "Bengaluru",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_002",
+    "domain": "tech",
+    "tokens": [
+      "Mistral",
+      "AI",
+      "trained",
+      "open-weight",
+      "models",
+      "in",
+      "Paris",
+      "using",
+      "PyTorch",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-MISC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_003",
+    "domain": "tech",
+    "tokens": [
+      "Grace",
+      "Hopper",
+      "pioneered",
+      "compiler",
+      "design",
+      "while",
+      "working",
+      "in",
+      "New",
+      "York",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_004",
+    "domain": "tech",
+    "tokens": [
+      "Shopify",
+      "scaled",
+      "checkout",
+      "services",
+      "from",
+      "Ottawa",
+      "to",
+      "Tokyo",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_005",
+    "domain": "tech",
+    "tokens": [
+      "Cohere",
+      "deployed",
+      "multilingual",
+      "Transformers",
+      "for",
+      "enterprises",
+      "in",
+      "Toronto",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_006",
+    "domain": "tech",
+    "tokens": [
+      "When",
+      "Amazon",
+      "expanded",
+      "logistics",
+      "in",
+      "Brazil",
+      ",",
+      "scientists",
+      "warned",
+      "about",
+      "the",
+      "Amazon",
+      "forest",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "test_007",
+    "domain": "tech",
+    "tokens": [
+      "An",
+      "engineer",
+      "dropped",
+      "an",
+      "apple",
+      "beside",
+      "his",
+      "iPad",
+      "inside",
+      "the",
+      "Apple",
+      "store",
+      "in",
+      "Osaka",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_008",
+    "domain": "tech",
+    "tokens": [
+      "Taiwan",
+      "Semiconductor",
+      "Manufacturing",
+      "built",
+      "wafer",
+      "lines",
+      "in",
+      "Phoenix",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_009",
+    "domain": "tech",
+    "tokens": [
+      "Palantir",
+      "moved",
+      "corporate",
+      "offices",
+      "from",
+      "Palo",
+      "Alto",
+      "to",
+      "Denver",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_010",
+    "domain": "tech",
+    "tokens": [
+      "Linus",
+      "Torvalds",
+      "reviewed",
+      "Linux",
+      "patches",
+      "submitted",
+      "from",
+      "Helsinki",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_011",
+    "domain": "finance",
+    "tokens": [
+      "Nirmala",
+      "Sitharaman",
+      "presented",
+      "fiscal",
+      "updates",
+      "in",
+      "New",
+      "Delhi",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_012",
+    "domain": "finance",
+    "tokens": [
+      "Morgan",
+      "Stanley",
+      "and",
+      "UBS",
+      "led",
+      "bond",
+      "issuances",
+      "in",
+      "Zurich",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_013",
+    "domain": "finance",
+    "tokens": [
+      "Federal",
+      "Reserve",
+      "economists",
+      "in",
+      "Chicago",
+      "analyzed",
+      "Nasdaq",
+      "valuations",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-MISC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "test_014",
+    "domain": "finance",
+    "tokens": [
+      "Klarna",
+      "expanded",
+      "consumer",
+      "credit",
+      "services",
+      "across",
+      "Sweden",
+      "and",
+      "Germany",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_015",
+    "domain": "finance",
+    "tokens": [
+      "Bank",
+      "of",
+      "Japan",
+      "policy",
+      "shifted",
+      "bond",
+      "yields",
+      "in",
+      "Tokyo",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_016",
+    "domain": "finance",
+    "tokens": [
+      "Ajay",
+      "Banga",
+      "spoke",
+      "at",
+      "the",
+      "World",
+      "Bank",
+      "forum",
+      "in",
+      "Washington",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_017",
+    "domain": "finance",
+    "tokens": [
+      "Charles",
+      "Schwab",
+      "relocated",
+      "brokerage",
+      "operations",
+      "to",
+      "Westlake",
+      "in",
+      "Texas",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_018",
+    "domain": "finance",
+    "tokens": [
+      "AIG",
+      "underwrote",
+      "maritime",
+      "insurance",
+      "in",
+      "Singapore",
+      "and",
+      "Rotterdam",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_019",
+    "domain": "finance",
+    "tokens": [
+      "Warren",
+      "Buffett",
+      "trimmed",
+      "Apple",
+      "holdings",
+      "during",
+      "the",
+      "fourth",
+      "quarter",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "test_020",
+    "domain": "finance",
+    "tokens": [
+      "European",
+      "Central",
+      "Bank",
+      "supervisors",
+      "met",
+      "in",
+      "Frankfurt",
+      "to",
+      "inspect",
+      "Eurozone",
+      "banks",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "test_021",
+    "domain": "news",
+    "tokens": [
+      "Amal",
+      "Clooney",
+      "argued",
+      "human",
+      "rights",
+      "cases",
+      "before",
+      "courts",
+      "in",
+      "The",
+      "Hague",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_022",
+    "domain": "news",
+    "tokens": [
+      "Associated",
+      "Press",
+      "reporters",
+      "filed",
+      "dispatches",
+      "from",
+      "Beirut",
+      "and",
+      "Amman",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_023",
+    "domain": "news",
+    "tokens": [
+      "Officials",
+      "from",
+      "Jordan",
+      "and",
+      "Egypt",
+      "met",
+      "diplomats",
+      "in",
+      "Cairo",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_024",
+    "domain": "news",
+    "tokens": [
+      "The",
+      "Washington",
+      "Post",
+      "examined",
+      "rail",
+      "safety",
+      "in",
+      "Washington",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_025",
+    "domain": "news",
+    "tokens": [
+      "UNICEF",
+      "delivered",
+      "school",
+      "supplies",
+      "to",
+      "Dhaka",
+      "and",
+      "Kathmandu",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_026",
+    "domain": "news",
+    "tokens": [
+      "Claudia",
+      "Sheinbaum",
+      "addressed",
+      "infrastructure",
+      "plans",
+      "in",
+      "Mexico",
+      "City",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_027",
+    "domain": "news",
+    "tokens": [
+      "Financial",
+      "Times",
+      "journalists",
+      "covered",
+      "energy",
+      "policy",
+      "in",
+      "Oslo",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_028",
+    "domain": "news",
+    "tokens": [
+      "Doctors",
+      "Without",
+      "Borders",
+      "established",
+      "clinics",
+      "near",
+      "Khartoum",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_029",
+    "domain": "news",
+    "tokens": [
+      "Kyodo",
+      "News",
+      "reported",
+      "ferry",
+      "delays",
+      "near",
+      "Sapporo",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_030",
+    "domain": "news",
+    "tokens": [
+      "The",
+      "African",
+      "Union",
+      "convened",
+      "summits",
+      "in",
+      "Addis",
+      "Ababa",
+      "."
+    ],
+    "ner_tags": [
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_031",
+    "domain": "science",
+    "tokens": [
+      "Kip",
+      "Thorne",
+      "collaborated",
+      "with",
+      "LIGO",
+      "observatories",
+      "in",
+      "Louisiana",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_032",
+    "domain": "science",
+    "tokens": [
+      "ESA",
+      "launched",
+      "the",
+      "Euclid",
+      "space",
+      "telescope",
+      "from",
+      "Florida",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_033",
+    "domain": "science",
+    "tokens": [
+      "Max",
+      "Planck",
+      "Institute",
+      "biologists",
+      "mapped",
+      "coral",
+      "reefs",
+      "near",
+      "Okinawa",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_034",
+    "domain": "science",
+    "tokens": [
+      "Venki",
+      "Ramakrishnan",
+      "studied",
+      "ribosome",
+      "structures",
+      "at",
+      "Cambridge",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_035",
+    "domain": "science",
+    "tokens": [
+      "University",
+      "of",
+      "Tokyo",
+      "physicists",
+      "tested",
+      "neutrino",
+      "detectors",
+      "in",
+      "Kamioka",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_036",
+    "domain": "science",
+    "tokens": [
+      "Broad",
+      "Institute",
+      "researchers",
+      "refined",
+      "CRISPR",
+      "diagnostics",
+      "in",
+      "Massachusetts",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_037",
+    "domain": "science",
+    "tokens": [
+      "Roscosmos",
+      "coordinated",
+      "orbital",
+      "docking",
+      "with",
+      "NASA",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "O"
+    ]
+  },
+  {
+    "id": "test_038",
+    "domain": "science",
+    "tokens": [
+      "Subrahmanyan",
+      "Chandrasekhar",
+      "conducted",
+      "astrophysics",
+      "research",
+      "at",
+      "University",
+      "of",
+      "Chicago",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "I-ORG",
+      "O"
+    ]
+  },
+  {
+    "id": "test_039",
+    "domain": "science",
+    "tokens": [
+      "Pasteur",
+      "Institute",
+      "virologists",
+      "monitored",
+      "seasonal",
+      "strains",
+      "in",
+      "Paris",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_040",
+    "domain": "science",
+    "tokens": [
+      "Rocket",
+      "Lab",
+      "launched",
+      "Electron",
+      "payloads",
+      "from",
+      "New",
+      "Zealand",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_041",
+    "domain": "sports",
+    "tokens": [
+      "Jude",
+      "Bellingham",
+      "scored",
+      "for",
+      "Real",
+      "Madrid",
+      "at",
+      "Santiago",
+      "Bernabéu",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_042",
+    "domain": "sports",
+    "tokens": [
+      "Coco",
+      "Gauff",
+      "won",
+      "the",
+      "US",
+      "Open",
+      "singles",
+      "final",
+      "in",
+      "New",
+      "York",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_043",
+    "domain": "sports",
+    "tokens": [
+      "McLaren",
+      "challenged",
+      "Ferrari",
+      "during",
+      "the",
+      "Formula",
+      "1",
+      "weekend",
+      "in",
+      "Suzuka",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "O",
+      "B-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_044",
+    "domain": "sports",
+    "tokens": [
+      "Jannik",
+      "Sinner",
+      "captured",
+      "the",
+      "Australian",
+      "Open",
+      "title",
+      "in",
+      "Melbourne",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_045",
+    "domain": "sports",
+    "tokens": [
+      "Bayer",
+      "Leverkusen",
+      "won",
+      "the",
+      "Bundesliga",
+      "unbeaten",
+      "in",
+      "Germany",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_046",
+    "domain": "sports",
+    "tokens": [
+      "Babar",
+      "Azam",
+      "captained",
+      "Pakistan",
+      "in",
+      "matches",
+      "held",
+      "in",
+      "Lahore",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-LOC",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_047",
+    "domain": "sports",
+    "tokens": [
+      "Denver",
+      "Nuggets",
+      "faced",
+      "Minnesota",
+      "Timberwolves",
+      "in",
+      "the",
+      "NBA",
+      "playoffs",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "test_048",
+    "domain": "sports",
+    "tokens": [
+      "Caitlin",
+      "Clark",
+      "joined",
+      "Indiana",
+      "Fever",
+      "after",
+      "starring",
+      "in",
+      "Iowa",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_049",
+    "domain": "sports",
+    "tokens": [
+      "Inter",
+      "Milan",
+      "celebrated",
+      "the",
+      "Serie",
+      "A",
+      "title",
+      "in",
+      "Milan",
+      "."
+    ],
+    "ner_tags": [
+      "B-ORG",
+      "I-ORG",
+      "O",
+      "O",
+      "B-MISC",
+      "I-MISC",
+      "O",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  },
+  {
+    "id": "test_050",
+    "domain": "sports",
+    "tokens": [
+      "Eliud",
+      "Kipchoge",
+      "won",
+      "marathons",
+      "in",
+      "Berlin",
+      "and",
+      "Tokyo",
+      "."
+    ],
+    "ner_tags": [
+      "B-PER",
+      "I-PER",
+      "O",
+      "O",
+      "O",
+      "B-LOC",
+      "O",
+      "B-LOC",
+      "O"
+    ]
+  }
+]
